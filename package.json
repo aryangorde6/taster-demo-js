@@ -1,0 +1,11 @@
+{
+  "name": "corner-shop",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "request": "^2.88.2"
+  }
+}
