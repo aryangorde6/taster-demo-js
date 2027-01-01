@@ -6,6 +6,6 @@
     "test": "node --test"
   },
   "dependencies": {
-    "request": "^2.88.2"
+    "got": "^16.3.2"
   }
 }
